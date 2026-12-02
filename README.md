@@ -13,7 +13,7 @@ This is a curated list of projects that are using grammY. Anyone is welcome to t
 
 ## Bots
 
-* [backmeupplz/voicy](https://github.com/backmeupplz/voicy/) ⭐ 918 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - A bot that transcribes audio messages to text.
+* [backmeupplz/voicy](https://github.com/backmeupplz/voicy/) ⭐ 916 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01 - A bot that transcribes audio messages to text.
 * [callsmusic/remix](https://github.com/callsmusic/remix) ⚠️ Archived - Stream YouTube videos, radios and audio files in Telegram calls.
 * [Astrian/tg-watchdog](https://github.com/Astrian/tg-watchdog) ⭐ 149 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-30 - The brand new anti-abuse solution for group chats. [ᴜsᴇ](https://t.me/WatchdogVerifyBot?startgroup=start\&admin=can_invite_users)
 * [Borodutch/VideoDownloadBot](https://github.com/Borodutch/VideoDownloadBot) ⭐ 146 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Download videos from the Internet to Telegram.
@@ -76,4 +76,4 @@ This is a curated list of projects that are using grammY. Anyone is welcome to t
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
