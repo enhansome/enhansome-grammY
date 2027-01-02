@@ -15,11 +15,11 @@
             "id": 75456200,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T18:33:38Z",
+            "last_commit": "2027-01-02T06:40:58Z",
             "open_issues": 0,
             "owner": "backmeupplz",
             "repo": "voicy",
-            "stars": 916,
+            "stars": 917,
             "topics": [
               "bot",
               "speech-recognition",
@@ -49,34 +49,8 @@
             "open_issues": 1,
             "owner": "callsmusic",
             "repo": "remix",
-            "stars": 188,
+            "stars": 190,
             "topics": []
-          },
-          "first_seen": "2026-08-28T13:05:26.186Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Astrian/tg-watchdog",
-          "description": "The brand new anti-abuse solution for group chats. ᴜsᴇ",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The brand-new solution for anti-abuse from Telegram groupchats.",
-            "homepage": "https://tgwatchdog.astrian.moe",
-            "id": 451886942,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-11-30T15:01:06Z",
-            "open_issues": 11,
-            "owner": "tg-watchdog",
-            "repo": "tg-watchdog",
-            "stars": 149,
-            "topics": [
-              "bot",
-              "telegram",
-              "telegram-bot",
-              "telegram-group"
-            ]
           },
           "first_seen": "2026-08-28T13:05:26.186Z"
         },
@@ -92,11 +66,11 @@
             "id": 430181916,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T12:36:09Z",
+            "last_commit": "2027-01-01T22:10:28Z",
             "open_issues": 0,
             "owner": "Borodutch",
             "repo": "VideoDownloadBot",
-            "stars": 146,
+            "stars": 152,
             "topics": [
               "bun",
               "instagram-downloader",
@@ -106,6 +80,32 @@
               "video-downloader",
               "youtube-downloader",
               "yt-dlp"
+            ]
+          },
+          "first_seen": "2026-08-28T13:05:26.186Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Astrian/tg-watchdog",
+          "description": "The brand new anti-abuse solution for group chats. ᴜsᴇ",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The brand-new solution for anti-abuse from Telegram groupchats.",
+            "homepage": "https://tgwatchdog.astrian.moe",
+            "id": 451886942,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2027-01-01T02:23:57Z",
+            "open_issues": 11,
+            "owner": "tg-watchdog",
+            "repo": "tg-watchdog",
+            "stars": 149,
+            "topics": [
+              "bot",
+              "telegram",
+              "telegram-bot",
+              "telegram-group"
             ]
           },
           "first_seen": "2026-08-28T13:05:26.186Z"
@@ -227,29 +227,6 @@
         },
         {
           "node_type": "item",
-          "title": "ThemerBot/ThemerBot",
-          "description": "Create themes for most official Telegram apps based on a picture. ᴜsᴇ",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Telegram bot to create Telegram themes based on a picture.",
-            "homepage": "https://t.me/ThemerBot",
-            "id": 137970634,
-            "language": "TypeScript",
-            "license": "AGPL-3.0",
-            "last_commit": "2026-10-29T10:21:58Z",
-            "open_issues": 1,
-            "owner": "ThemerBot",
-            "repo": "ThemerBot",
-            "stars": 30,
-            "topics": [
-              "hacktoberfest"
-            ]
-          },
-          "first_seen": "2026-08-28T13:05:26.186Z"
-        },
-        {
-          "node_type": "item",
           "title": "dcdunkan/syntax-highlighter-bot",
           "description": "Syntax highlighting for code blocks in messages. ᴜsᴇ",
           "children": [],
@@ -274,6 +251,29 @@
               "puppeteer",
               "syntax-highlighting",
               "telegram-bot"
+            ]
+          },
+          "first_seen": "2026-08-28T13:05:26.186Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ThemerBot/ThemerBot",
+          "description": "Create themes for most official Telegram apps based on a picture. ᴜsᴇ",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Telegram bot to create Telegram themes based on a picture.",
+            "homepage": "https://t.me/ThemerBot",
+            "id": 137970634,
+            "language": "TypeScript",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-10-29T10:21:58Z",
+            "open_issues": 1,
+            "owner": "ThemerBot",
+            "repo": "ThemerBot",
+            "stars": 29,
+            "topics": [
+              "hacktoberfest"
             ]
           },
           "first_seen": "2026-08-28T13:05:26.186Z"
@@ -364,7 +364,7 @@
             "open_issues": 2,
             "owner": "binamralamsal",
             "repo": "WordSeek",
-            "stars": 20,
+            "stars": 19,
             "topics": [
               "drizzle-orm",
               "grammy",
@@ -481,7 +481,7 @@
             "id": 402202222,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-02T19:32:22Z",
+            "last_commit": "2026-12-30T20:56:00Z",
             "open_issues": 0,
             "owner": "vrumger",
             "repo": "GibHugBot",
@@ -773,7 +773,7 @@
           "description": "Search which platform hosts a movie all around the world.",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Telegram Bot to search which platform (free or flatrate) hosts a movie all around the world",
             "homepage": "https://doveguardarlo.it",
             "id": 395409147,
@@ -835,36 +835,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T13:05:26.186Z"
-        },
-        {
-          "node_type": "item",
-          "title": "theluckystrike/telegram-reminder-bot",
-          "description": "Set and manage reminders in Telegram chats, running on Cloudflare Workers. ᴜsᴇ",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Telegram reminder bot for any group chat — reminders delivered in chat by a 1-minute cron, in your own timezone.",
-            "homepage": "https://tg.zovo.one/bots/nudge/",
-            "id": 1356580328,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-09-09T08:56:30Z",
-            "open_issues": 0,
-            "owner": "zovo-one",
-            "repo": "telegram-reminder-bot",
-            "stars": 0,
-            "topics": [
-              "cloudflare-workers",
-              "durable-objects",
-              "grammy",
-              "reminders",
-              "telegram",
-              "telegram-bot",
-              "telegram-mini-app",
-              "typescript"
-            ]
-          },
-          "first_seen": "2026-10-17T05:49:33.145Z"
         }
       ],
       "title": "Bots"
@@ -888,7 +858,7 @@
             "open_issues": 15,
             "owner": "bot-base",
             "repo": "telegram-bot-template",
-            "stars": 447,
+            "stars": 448,
             "topics": [
               "bot",
               "bun",
@@ -928,7 +898,7 @@
             "open_issues": 0,
             "owner": "Borodutch",
             "repo": "telegram-bot-starter",
-            "stars": 242,
+            "stars": 241,
             "topics": [
               "mongodb",
               "telegram",
@@ -953,7 +923,7 @@
             "open_issues": 1,
             "owner": "PavloPoliakov",
             "repo": "grammy-with-tests",
-            "stars": 29,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-28T13:05:26.186Z"
@@ -1118,8 +1088,8 @@
             "id": 1348598291,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-10-19T16:28:45Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-29T02:23:25Z",
+            "open_issues": 2,
             "owner": "FlowCastle",
             "repo": "flowcastle-sdk",
             "stars": 4,
@@ -1180,7 +1150,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T22:58:51.201Z",
+    "last_updated": "2027-01-02T08:04:01.527Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of community projects leveraging the grammY ecosystem.",
@@ -1188,8 +1158,8 @@
       "id": 399372284,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-10-29T08:37:29Z",
-      "open_issues": 5,
+      "last_commit": "2026-12-29T23:12:39Z",
+      "open_issues": 3,
       "owner": "grammyjs",
       "repo": "awesome-grammY",
       "stars": 284,
@@ -1199,7 +1169,7 @@
         "hacktoberfest"
       ]
     },
-    "original_repository_sha": "c57e9ce19e6e98f48604984d71d260f64e245b9b",
+    "original_repository_sha": "e6c28ab0115e486f23a815026d5c86bcec4398e3",
     "enhanced_repository": "enhansome/enhansome-grammY",
     "enhanced_repository_description": null,
     "title": "Awesome grammY with stars"
